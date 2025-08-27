@@ -1,0 +1,12 @@
+../Core/Src/app.c:32:13:cdc_write	3
+../Core/Src/app.c:41:13:cdc_printf	3
+../Core/Src/app.c:54:6:sendByteUART	1
+../Core/Src/app.c:59:13:uart1_send	1
+../Core/Src/app.c:64:6:uart1_send_str	1
+../Core/Src/app.c:73:16:e32_wait_aux_high	3
+../Core/Src/app.c:85:13:e32_set_mode_config	1
+../Core/Src/app.c:93:13:e32_set_mode_normal	1
+../Core/Src/app.c:101:26:e32_send_at_wait	10
+../Core/Src/app.c:122:26:e32_set_power_21dBm	4
+../Core/Src/app.c:138:6:e32_basic_init	3
+../Core/Src/app.c:162:6:waitForCommand	13

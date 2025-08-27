@@ -1,0 +1,7 @@
+../Core/Src/e32.c:22:13:pc_print	24	static
+../Core/Src/e32.c:26:6:E32_Init	16	static
+../Core/Src/e32.c:31:6:E32_SetModeNormal	8	static
+../Core/Src/e32.c:36:6:E32_SetModeConfig	8	static
+../Core/Src/e32.c:41:6:E32_WaitAUX_High	24	static
+../Core/Src/e32.c:50:6:E32_SendAT	24	static
+../Core/Src/e32.c:54:6:E32_QueryPower	96	static
